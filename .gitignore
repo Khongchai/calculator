@@ -1,1 +1,5 @@
 PRD.md
+node_modules
+dist
+engine/build
+src/generated

@@ -1,0 +1,8 @@
+{
+    "driverId": "drawdy.calculator",
+    "driverName": "Calculator",
+    "driverVersion": "0.1.0",
+    "description": "Type a calculation ending in = in any text and the answer appears in grey. Press Tab to keep it. Handles units, currencies, dates, percentages and series.",
+    "main": "main.js",
+    "permissions": ["scene", "storage", "dom"]
+}
