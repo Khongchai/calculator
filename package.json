@@ -13,7 +13,7 @@
         "typecheck": "tsc --noEmit"
     },
     "devDependencies": {
-        "@drawdy/driver-protocol": "file:../../packages/drawdy-driver-protocol",
+        "@drawdy/driver-protocol": "^1.6.0",
         "@rollup/plugin-typescript": "^12.1.2",
         "@types/node": "^20",
         "fflate": "^0.8.2",
