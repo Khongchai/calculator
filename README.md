@@ -2,9 +2,7 @@
 
 Do math right on your board. Type a calculation that ends with `=` in any text, sticky note or shape label. The answer shows up in grey. Press **Tab** to keep it.
 
-```
-1 + 1 = 2
-```
+![Typing three series on a board. Each answer appears in grey after the = and is kept with Tab: 28, 127 and 2.](media/series.gif)
 
 If you don't want the answer, keep typing and it goes away.
 
@@ -15,6 +13,8 @@ If you don't want the answer, keep typing and it goes away.
 3. Press **Tab**. `48` is added after the `=`.
 
 To see what it can do, click the calculator button in the dock. It opens a panel of examples, from simple to advanced. Hover over a button to preview the example with its answer. Click it to add the example to the middle of your board, ready to accept with **Tab**.
+
+![Opening the calculator panel, hovering over examples to preview them, then clicking Arithmetic series and pressing Tab on the board.](media/panel.gif)
 
 ## What you can type
 
@@ -29,6 +29,8 @@ To see what it can do, click the calculator button in the dock. It opens a panel
 Parentheses can go as deep as you like. You can use `×`, `÷`, `^` for powers, and words like `plus`, `times` and `divided by`.
 
 ### Percentages
+
+![Typing percentages and unit conversions, each answer kept with Tab.](media/everyday.gif)
 
 | Type | Answer |
 | --- | --- |
@@ -49,17 +51,15 @@ Length, weight, volume, area, temperature, time, speed, angles and data sizes al
 
 ### Money
 
-```
-100 usd in thb =
-((1 + 1) in usd) + 3 thb =
-1 btc in usd =
-```
+![Converting dollars to baht, mixing dollars and baht, and converting bitcoin to euros.](media/money.gif)
 
 Supported currencies: USD, EUR, GBP, JPY, CNY, KRW, INR, CHF and THB, plus Bitcoin (BTC), Ethereum (ETH), Solana (SOL), gold (XAU) and silver (XAG). You can also use symbols: `$`, `€`, `£`, `¥` and `฿`.
 
 Exchange rates are updated every hour while you're online. When you're offline, the last rates it downloaded are used.
 
 ### Dates
+
+![Adding days and weeks to today, and counting the weeks until Christmas.](media/dates.gif)
 
 | Type | Answer |
 | --- | --- |
@@ -73,11 +73,7 @@ Dates are written the way your browser writes them. With Thai settings, years ar
 
 Give a number a name on one line, then use the name below it:
 
-```
-rent = 12,000 thb
-food = 6,500 thb
-rent + food = 18,500 THB
-```
+![Naming rent and food, adding them, then multiplying the previous answer by 12.](media/names.gif)
 
 `prev` (or `ans`) is the answer on the line just above.
 
@@ -85,11 +81,7 @@ rent + food = 18,500 THB
 
 Type `sum` to add up every line above it, and `average` to average them. Each list ends at a blank line, so one note can hold several lists.
 
-```
-coffee 120 thb
-lunch 180 thb
-sum = 300 THB
-```
+![A sticky note listing coffee, lunch and taxi costs, with sum = 395 THB at the bottom.](media/list.gif)
 
 Words in front of a number, like `coffee`, are skipped.
 
